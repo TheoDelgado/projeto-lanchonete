@@ -6,7 +6,7 @@ Uma lanchonete recebe pedidos de delivery. O cardápio tem produtos, adicionais 
 extra) e combos; o cliente escolhe a forma de pagamento (que muda o valor); o pedido passa por
 etapas (recebido, em preparo, entregue ou cancelado); e cliente e cozinha precisam ser avisados.
 
-## Padrões usados e por quê
+## Padrões usados e por que
 
 | Padrão | Classes | Problema que resolve |
 |---|---|---|
