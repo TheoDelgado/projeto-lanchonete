@@ -40,7 +40,7 @@ class PedidoTest {
                 .build();
     }
 
-    // ----- Valores (Strategy + Singleton) -----
+    // Valores (Strategy + Singleton)
 
     @Test
     void deveCalcularSubtotal() {
@@ -73,7 +73,7 @@ class PedidoTest {
         assertEquals(42.0f, pedido.calcularTotal(), 0.01f);
     }
 
-    // ----- Pedido recebido -----
+    // Pedido recebido
 
     @Test
     void deveIniciarComoRecebido() {
@@ -108,7 +108,7 @@ class PedidoTest {
         assertSame(PedidoEstadoCancelado.getInstance(), pedido.getEstado());
     }
 
-    // ----- Pedido em preparo -----
+    // Pedido em preparo
 
     @Test
     void naoDevePrepararPedidoEmPreparo() {
@@ -136,7 +136,7 @@ class PedidoTest {
         assertEquals("Em preparo", pedido.getNomeEstado());
     }
 
-    // ----- Estados finais -----
+    // Estados finais
 
     @Test
     void naoDeveAlterarPedidoEntregue() {

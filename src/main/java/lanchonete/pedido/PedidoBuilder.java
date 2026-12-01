@@ -5,9 +5,9 @@ import lanchonete.config.Configuracao;
 import lanchonete.pagamento.EstrategiaPagamento;
 
 /**
- * BUILDER: monta o pedido passo a passo e concentra todas as validações
- * no build(). Só o que é obrigatório precisa ser informado; a observação
- * é opcional. Nunca existe um pedido incompleto em circulação.
+   BUILDER: monta o pedido passo a passo e concentra todas as validações
+   no build(). Só o que é obrigatório precisa ser informado; a observação
+   é opcional. Nunca existe um pedido incompleto em circulação.
  */
 public class PedidoBuilder {
 

@@ -1,9 +1,9 @@
 package lanchonete.config;
 
 /**
- * SINGLETON: configurações globais da lanchonete.
- * Só existe uma configuração, compartilhada por todo o sistema
- * (o pedido usa a taxa de entrega e o builder usa o valor mínimo).
+   SINGLETON: configurações globais da lanchonete.
+   Só existe uma configuração, compartilhada por todo o sistema
+   (o pedido usa a taxa de entrega e o builder usa o valor mínimo).
  */
 public class Configuracao {
 

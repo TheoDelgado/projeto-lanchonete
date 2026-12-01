@@ -1,9 +1,9 @@
 package lanchonete.cardapio;
 
 /**
- * DECORATOR: acrescenta um adicional (preço e descrição) a qualquer item
- * do cardápio, sem criar uma subclasse para cada combinação possível.
- * Os adicionais podem ser empilhados.
+   DECORATOR: acrescenta um adicional (preço e descrição) a qualquer item
+   do cardápio, sem criar uma subclasse para cada combinação possível.
+   Os adicionais podem ser empilhados.
  */
 public abstract class AdicionalDecorator implements ItemCardapio {
 

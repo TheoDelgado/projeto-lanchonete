@@ -4,9 +4,9 @@ import java.util.Observable;
 import java.util.Observer;
 
 /**
- * OBSERVER: a cozinha também acompanha o pedido (por exemplo, para
- * interromper o preparo se ele for cancelado). Cliente e cozinha observam
- * o mesmo pedido sem que o pedido conheça nenhum dos dois.
+   OBSERVER: a cozinha também acompanha o pedido (por exemplo, para
+   interromper o preparo se ele for cancelado). Cliente e cozinha observam
+   o mesmo pedido sem que o pedido conheça nenhum dos dois.
  */
 public class Cozinha implements Observer {
 

@@ -39,7 +39,6 @@ class PagamentoFactoryTest {
 
     @Test
     void deveRetornarExcecaoParaClasseQueNaoEUmaEstrategia() {
-        // "PagamentoFactory" existe, mas não é uma EstrategiaPagamento
         IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
                 () -> PagamentoFactory.obterPagamento("Factory"));
 

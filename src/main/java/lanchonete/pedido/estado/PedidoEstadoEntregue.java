@@ -1,7 +1,7 @@
 package lanchonete.pedido.estado;
 
 /**
- * Estado final: nenhuma transição é permitida.
+   Estado final: nenhuma transição é permitida.
  */
 public class PedidoEstadoEntregue extends PedidoEstado {
 

@@ -1,7 +1,7 @@
 package lanchonete.pagamento;
 
 /**
- * Pix: 5% de desconto.
+   Pix: 5% de desconto.
  */
 public class PagamentoPix implements EstrategiaPagamento {
 

@@ -12,12 +12,12 @@ import java.util.List;
 import java.util.Observable;
 
 /**
- * Pedido de delivery.
- *
- * - STATE: o comportamento (preparar, entregar, cancelar) depende do estado atual.
- * - OBSERVER: é o "observável"; toda mudança de estado avisa os observadores inscritos.
- * - STRATEGY: o valor final é calculado pela estratégia de pagamento escolhida.
- * - BUILDER: o construtor e os setters não são públicos; o pedido só é criado pelo PedidoBuilder.
+   Pedido de delivery.
+
+   - STATE: o comportamento (preparar, entregar, cancelar) depende do estado atual.
+   - OBSERVER: é o "observável"; toda mudança de estado avisa os observadores inscritos.
+   - STRATEGY: o valor final é calculado pela estratégia de pagamento escolhida.
+   - BUILDER: o construtor e os setters não são públicos; o pedido só é criado pelo PedidoBuilder.
  */
 public class Pedido extends Observable {
 
@@ -104,8 +104,8 @@ public class Pedido extends Observable {
     }
 
     /**
-     * Chamado pelos próprios estados ao fazer uma transição válida.
-     * É aqui que o OBSERVER é disparado.
+       Chamado pelos próprios estados ao fazer uma transição válida.
+       É aqui que o OBSERVER é disparado.
      */
     public void setEstado(PedidoEstado estado) {
         this.estado = estado;

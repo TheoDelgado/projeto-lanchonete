@@ -1,7 +1,7 @@
 package lanchonete.pagamento;
 
 /**
- * Dinheiro: sem desconto e sem acréscimo.
+   Dinheiro: sem desconto e sem acréscimo.
  */
 public class PagamentoDinheiro implements EstrategiaPagamento {
 

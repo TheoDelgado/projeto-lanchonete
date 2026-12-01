@@ -1,7 +1,7 @@
 package lanchonete.cardapio;
 
 /**
- * COMPOSITE (folha): um produto simples do cardápio.
+   COMPOSITE (folha): um produto simples do cardápio.
  */
 public class Produto implements ItemCardapio {
 

@@ -4,9 +4,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * COMPOSITE (composto): um combo agrupa itens do cardápio, que podem ser
- * produtos, itens com adicionais ou outros combos. Quem usa o combo não
- * precisa saber o que existe dentro dele.
+   COMPOSITE (composto): um combo agrupa itens do cardápio, que podem ser
+   produtos, itens com adicionais ou outros combos. Quem usa o combo não
+   precisa saber o que existe dentro dele.
  */
 public class Combo implements ItemCardapio {
 

@@ -3,8 +3,8 @@ package lanchonete.pedido.estado;
 import lanchonete.pedido.Pedido;
 
 /**
- * STATE: por padrão nenhuma transição é permitida. Cada estado concreto
- * sobrescreve apenas as transições que são válidas para ele.
+   STATE: por padrão nenhuma transição é permitida. Cada estado concreto
+   sobrescreve apenas as transições que são válidas para ele.
  */
 public abstract class PedidoEstado {
 

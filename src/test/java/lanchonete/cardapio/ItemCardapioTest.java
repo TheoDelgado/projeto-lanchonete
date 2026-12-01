@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class ItemCardapioTest {
 
-    // ----- Produto (folha do Composite) -----
+    // Produto (folha do Composite)
 
     @Test
     void deveRetornarDescricaoEPrecoDoProduto() {
@@ -16,7 +16,7 @@ class ItemCardapioTest {
         assertEquals(20.0f, xBurger.getPreco(), 0.01f);
     }
 
-    // ----- Decorator -----
+    // Decorator
 
     @Test
     void deveAcrescentarBaconAoProduto() {
@@ -42,7 +42,7 @@ class ItemCardapioTest {
         assertEquals(27.0f, item.getPreco(), 0.01f);
     }
 
-    // ----- Combo (composto do Composite) -----
+    // Combo (composto do Composite)
 
     @Test
     void deveCalcularPrecoDoComboComDesconto() {

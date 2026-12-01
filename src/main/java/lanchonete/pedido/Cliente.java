@@ -4,8 +4,8 @@ import java.util.Observable;
 import java.util.Observer;
 
 /**
- * OBSERVER: o cliente é avisado automaticamente sempre que o estado
- * do seu pedido muda, sem precisar ficar perguntando.
+   OBSERVER: o cliente é avisado automaticamente sempre que o estado
+   do seu pedido muda, sem precisar ficar perguntando.
  */
 public class Cliente implements Observer {
 

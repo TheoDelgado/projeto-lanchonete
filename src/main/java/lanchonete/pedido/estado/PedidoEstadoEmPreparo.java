@@ -3,7 +3,7 @@ package lanchonete.pedido.estado;
 import lanchonete.pedido.Pedido;
 
 /**
- * Em preparo: só pode ser entregue. Depois que a cozinha começou, não dá mais para cancelar.
+   Em preparo: só pode ser entregue. Depois que a cozinha começou, não dá mais para cancelar.
  */
 public class PedidoEstadoEmPreparo extends PedidoEstado {
 

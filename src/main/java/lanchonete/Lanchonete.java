@@ -13,10 +13,10 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * FACADE: ponto de entrada único do sistema. Quem usa a lanchonete faz o
- * pedido em uma chamada e não precisa saber que, por trás, a Factory escolhe
- * o pagamento, o Builder monta e valida o pedido e o Observer inscreve
- * cliente e cozinha.
+   FACADE: ponto de entrada único do sistema. Quem usa a lanchonete faz o
+   pedido em uma chamada e não precisa saber que, por trás, a Factory escolhe
+   o pagamento, o Builder monta e valida o pedido e o Observer inscreve
+   cliente e cozinha.
  */
 public class Lanchonete {
 

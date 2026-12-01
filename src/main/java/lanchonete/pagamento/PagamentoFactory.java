@@ -1,10 +1,10 @@
 package lanchonete.pagamento;
 
 /**
- * FACTORY METHOD: transforma o texto digitado pelo cliente ("Pix", "Cartao",
- * "Dinheiro") na estratégia de pagamento correspondente, por reflexão.
- * Para aceitar uma nova forma de pagamento basta criar a classe
- * "Pagamento<Nome>"; esta fábrica não precisa ser alterada.
+   FACTORY METHOD: transforma o texto digitado pelo cliente ("Pix", "Cartao",
+   "Dinheiro") na estratégia de pagamento correspondente, por reflexão.
+   Para aceitar uma nova forma de pagamento basta criar a classe
+   "Pagamento<Nome>"; esta fábrica não precisa ser alterada.
  */
 public class PagamentoFactory {
 
